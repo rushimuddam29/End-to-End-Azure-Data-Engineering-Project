@@ -15,8 +15,8 @@ This project serves as a learning opportunity for common data engineering practi
 - Utilized the AdventureWorks dataset from Microsoft.
 - Set up an on-premises Microsoft SQL server on a personal computer.
 - Imported the dataset using Microsoft SQL Server Management Studio.
-- Created a new user profile, "mrk."
-- Saved "mrk" profile's password credentials as a Secret in Azure Key Vault.
+- Created a new user profile, "sa."
+- Saved "sa" profile's password credentials as a Secret in Azure Key Vault.
 
 
 
